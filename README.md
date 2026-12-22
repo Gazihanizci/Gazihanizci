@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Üst Dalga Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:4c1d95,100:0891b2&height=190&section=header&text=Gazihan%20%C4%B0zci&fontSize=50&fontColor=ffffff&animation=twinkling&desc=Computer%20Engineer%20%7C%20Java%20%26%20Spring%20Boot%20%7C%20AppSec%20%26%20AI&descAlignY=74&descSize=17" width="100%" alt="Gazihan İzci Banner" />
-
 <!-- Dinamik Yazı Animasyonu -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=850&color=22D3EE&center=true&vCenter=true&width=780&lines=Java+21+%26+Spring+Boot+Backend+Architect;Multi-Step+Workflow+Engine+%26+RBAC+Systems;Web+AppSec%2C+CAPT+%26+Post-Quantum+Crypto+R%26D;Flutter+%26+React+Native+Cross-Platform+Apps;gazihanizci.com.tr+%E2%80%94+Full+Portfolio" alt="Typing SVG" />
