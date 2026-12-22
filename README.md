@@ -53,6 +53,26 @@
 
 ---
 
+## 📊 Language Telemetry &amp; Distribution
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gazihanizci&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=22d3ee" width="100%" alt="Top Languages Compact" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gazihanizci&layout=donut&langs_count=8&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=22d3ee" width="100%" alt="Top Languages Donut" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gazihanizci&theme=tokyonight&hide_border=true&background=090d16&ring=22d3ee&fire=f59e0b&currStreakLabel=22d3ee" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ☕ Java &amp; Backend Architecture Graph
 
 ```mermaid
